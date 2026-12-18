@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-login-screens
 
 Brand the Silverstripe login screens from YAML. Extends [silverstripe/login-forms](https://github.com/silverstripe/login-forms) (login, lost password, change password): set hex colours and pick a logo from your theme. No template or Sass work.
